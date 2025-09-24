@@ -3,7 +3,7 @@
 ## Components supported
 
 - [x]  [Proof Service](https://docs.next.id/core-concepts/proof-service/ps-intro)
-- [x]  [KV Service](https://docs.next.id/kv-service/kv-intro)
+- [x]  [KV Service](https://docs.next.id/core-concepts/proof-service/ks-intro)
 
 ## usage
 
